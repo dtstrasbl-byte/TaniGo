@@ -1,0 +1,24 @@
+; Engine configuration file.
+; Godot 3.5.3 — Tani Go Complete Edition
+
+config_version=4
+
+[application]
+
+config/name="TaniGo Farm"
+config/description="Game Simulasi Pertanian 2D & Edukasi SDGs (2, 8, 12, 15)"
+run/main_scene="res://scenes/MainGame.tscn"
+config/icon="res://assets/sprites/crop_padi_3.png"
+
+[display]
+
+window/size/width=1280
+window/size/height=720
+window/stretch/mode="2d"
+window/stretch/aspect="keep"
+
+[rendering]
+
+environment/default_clear_color=Color( 0.16, 0.3, 0.18, 1 )
+quality/driver/driver_name="GLES2"
+2d/snapping/use_gpu_pixel_snap=false
